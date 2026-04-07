@@ -1,0 +1,142 @@
+[
+    {
+        "name": "Sarah Johnson",
+        "title": "Frontend Developer",
+        "company": "TechNova",
+        "location": "New York, USA",
+        "skills": [
+            "React",
+            "JavaScript",
+            "CSS",
+            "Tailwind"
+        ],
+        "experience": "3 years",
+        "education": "BS Computer Science"
+    },
+    {
+        "name": "Michael Chen",
+        "title": "Backend Engineer",
+        "company": "DataStream",
+        "location": "San Francisco, USA",
+        "skills": [
+            "Node.js",
+            "Python",
+            "PostgreSQL",
+            "Docker"
+        ],
+        "experience": "5 years",
+        "education": "MS Software Engineering"
+    },
+    {
+        "name": "Elena Rodriguez",
+        "title": "UI/UX Designer",
+        "company": "CreativeFlow",
+        "location": "Barcelona, Spain",
+        "skills": [
+            "Figma",
+            "Adobe XD",
+            "User Research",
+            "Prototyping"
+        ],
+        "experience": "4 years",
+        "education": "BA Digital Design"
+    },
+    {
+        "name": "David Smith",
+        "title": "Full Stack Developer",
+        "company": "WebWorks",
+        "location": "London, UK",
+        "skills": [
+            "Next.js",
+            "TypeScript",
+            "Express",
+            "MongoDB"
+        ],
+        "experience": "2 years",
+        "education": "BS Information Technology"
+    },
+    {
+        "name": "Aisha Khan",
+        "title": "Data Scientist",
+        "company": "InsightAI",
+        "location": "Toronto, Canada",
+        "skills": [
+            "Python",
+            "TensorFlow",
+            "Pandas",
+            "SQL"
+        ],
+        "experience": "6 years",
+        "education": "PhD Computer Science"
+    },
+    {
+        "name": "James Wilson",
+        "title": "DevOps Engineer",
+        "company": "CloudScale",
+        "location": "Austin, USA",
+        "skills": [
+            "AWS",
+            "Kubernetes",
+            "Terraform",
+            "CI/CD"
+        ],
+        "experience": "7 years",
+        "education": "BS Computer Science"
+    },
+    {
+        "name": "Yuki Tanaka",
+        "title": "Mobile Developer",
+        "company": "AppZen",
+        "location": "Tokyo, Japan",
+        "skills": [
+            "Flutter",
+            "Dart",
+            "Firebase",
+            "iOS/Android"
+        ],
+        "experience": "3 years",
+        "education": "BS Systems Engineering"
+    },
+    {
+        "name": "Sophia Muller",
+        "title": "Product Manager",
+        "company": "InnoVentures",
+        "location": "Berlin, Germany",
+        "skills": [
+            "Agile",
+            "Scrum",
+            "Product Roadmap",
+            "Jira"
+        ],
+        "experience": "5 years",
+        "education": "MBA"
+    },
+    {
+        "name": "Liam O'Connor",
+        "title": "Security Analyst",
+        "company": "CyberGuard",
+        "location": "Dublin, Ireland",
+        "skills": [
+            "Pentesting",
+            "Network Security",
+            "Python",
+            "Linux"
+        ],
+        "experience": "4 years",
+        "education": "BS Cyber Security"
+    },
+    {
+        "name": "Priya Sharma",
+        "title": "QA Engineer",
+        "company": "QualityFirst",
+        "location": "Bangalore, India",
+        "skills": [
+            "Selenium",
+            "Cypress",
+            "Java",
+            "Test Automation"
+        ],
+        "experience": "4 years",
+        "education": "B.Tech Computer Science"
+    }
+]
